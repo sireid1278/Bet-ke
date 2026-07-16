@@ -1,0 +1,6 @@
+{
+  "name": "Kenyan Betting Platform",
+  "description": "A comprehensive Kenyan betting platform featuring sports betting, casino games, M-Pesa wallets, secure user authentication, and an administrative dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
